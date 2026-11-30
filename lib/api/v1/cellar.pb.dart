@@ -3599,6 +3599,7 @@ class RecordConsumptionRequest extends $pb.GeneratedMessage {
     $3.Timestamp? consumedAt,
     $core.String? note,
     $core.double? rating,
+    $core.String? timeZone,
   }) {
     final $result = create();
     if (cellarEntryId != null) {
@@ -3616,6 +3617,9 @@ class RecordConsumptionRequest extends $pb.GeneratedMessage {
     if (rating != null) {
       $result.rating = rating;
     }
+    if (timeZone != null) {
+      $result.timeZone = timeZone;
+    }
     return $result;
   }
   RecordConsumptionRequest._() : super();
@@ -3628,6 +3632,7 @@ class RecordConsumptionRequest extends $pb.GeneratedMessage {
     ..aOM<$3.Timestamp>(3, _omitFieldNames ? '' : 'consumedAt', subBuilder: $3.Timestamp.create)
     ..aOS(4, _omitFieldNames ? '' : 'note')
     ..a<$core.double>(5, _omitFieldNames ? '' : 'rating', $pb.PbFieldType.OD)
+    ..aOS(6, _omitFieldNames ? '' : 'timeZone')
     ..hasRequiredFields = false
   ;
 
@@ -3698,6 +3703,16 @@ class RecordConsumptionRequest extends $pb.GeneratedMessage {
   $core.bool hasRating() => $_has(4);
   @$pb.TagNumber(5)
   void clearRating() => clearField(5);
+
+  /// IANA zone of the user, e.g. "America/Vancouver". Decides which date is "today"; UTC when empty.
+  @$pb.TagNumber(6)
+  $core.String get timeZone => $_getSZ(5);
+  @$pb.TagNumber(6)
+  set timeZone($core.String v) { $_setString(5, v); }
+  @$pb.TagNumber(6)
+  $core.bool hasTimeZone() => $_has(5);
+  @$pb.TagNumber(6)
+  void clearTimeZone() => clearField(6);
 }
 
 class RecordConsumptionResponse extends $pb.GeneratedMessage {

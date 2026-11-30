@@ -792,6 +792,7 @@ const RecordConsumptionRequest$json = {
     {'1': 'consumed_at', '3': 3, '4': 1, '5': 11, '6': '.google.protobuf.Timestamp', '10': 'consumedAt'},
     {'1': 'note', '3': 4, '4': 1, '5': 9, '9': 0, '10': 'note', '17': true},
     {'1': 'rating', '3': 5, '4': 1, '5': 1, '9': 1, '10': 'rating', '17': true},
+    {'1': 'time_zone', '3': 6, '4': 1, '5': 9, '10': 'timeZone'},
   ],
   '8': [
     {'1': '_note'},
@@ -804,8 +805,8 @@ final $typed_data.Uint8List recordConsumptionRequestDescriptor = $convert.base64
     'ChhSZWNvcmRDb25zdW1wdGlvblJlcXVlc3QSJgoPY2VsbGFyX2VudHJ5X2lkGAEgASgEUg1jZW'
     'xsYXJFbnRyeUlkEhoKCHF1YW50aXR5GAIgASgDUghxdWFudGl0eRI7Cgtjb25zdW1lZF9hdBgD'
     'IAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBSCmNvbnN1bWVkQXQSFwoEbm90ZRgEIA'
-    'EoCUgAUgRub3RliAEBEhsKBnJhdGluZxgFIAEoAUgBUgZyYXRpbmeIAQFCBwoFX25vdGVCCQoH'
-    'X3JhdGluZw==');
+    'EoCUgAUgRub3RliAEBEhsKBnJhdGluZxgFIAEoAUgBUgZyYXRpbmeIAQESGwoJdGltZV96b25l'
+    'GAYgASgJUgh0aW1lWm9uZUIHCgVfbm90ZUIJCgdfcmF0aW5n');
 
 @$core.Deprecated('Use recordConsumptionResponseDescriptor instead')
 const RecordConsumptionResponse$json = {
